@@ -10,8 +10,8 @@ import os
 app = Flask(__name__)
 
 # LINE credentials (replace with your actual credentials)
-line_bot_api = LineBotApi(Htr+xcS69uOdiUvaRXQ0VLFAwazF18vAUDavIobPVfP14msx1b3pqOJfPFLORUMPJaAt4CjwXDsgu1Q7ygMmVdAqL+ZOHxGwQMRzCaBzFlEIdZ6Z9O+AE08nkZipNh8xMkaib0lYi1lh2n+aZgqSpQdB04t89/1O/w1cDnyilFU=)
-handler = WebhookHandler(d6a6c9d10bbcc6e1bf52cb5c16ee1ad7)
+line_bot_api = LineBotApi('Htr+xcS69uOdiUvaRXQ0VLFAwazF18vAUDavIobPVfP14msx1b3pqOJfPFLORUMPJaAt4CjwXDsgu1Q7ygMmVdAqL+ZOHxGwQMRzCaBzFlEIdZ6Z9O+AE08nkZipNh8xMkaib0lYi1lh2n+aZgqSpQdB04t89/1O/w1cDnyilFU=')
+handler = WebhookHandler('d6a6c9d10bbcc6e1bf52cb5c16ee1ad7')
 
 # Excel file path
 excel_path = Tiling_Progress_Tracker.xlsx
